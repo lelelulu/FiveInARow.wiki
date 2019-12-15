@@ -9,6 +9,9 @@ Welcome to the FiveInARow wiki!
 
 This app, “FiveInARow”, let users enjoy the famous strategy game either with their devices or with their friends. There are 2 difficulty levels for the players to choose if they want to play against their devices. The users will have their game accounts and log in with their passwords every time. Their scores of wins and losses will be recorded and they can view their scores by pressing “HISTORY”. During the game, users can undo a piece by pressing “REGRET”.
 
+## App Demo
+We use the flow chart to show our app:
+[workflow.jpg](https://i.loli.net/2019/12/14/96cWtOFonLGPKed.jpg)
 
 ## Design Documentation 
 + [Design Summary](designsummary)
