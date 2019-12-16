@@ -9,6 +9,21 @@ Welcome to the FiveInARow wiki!
 
 This app, “FiveInARow”, let users enjoy the famous strategy game either with their devices or with their friends. There are 2 difficulty levels for the players to choose if they want to play against their devices. The users will have their game accounts and log in with their passwords every time. Their scores of wins and losses will be recorded and they can view their scores by pressing “HISTORY”. During the game, users can undo a piece by pressing “REGRET”.
 
+## App Features:
+1. Sign up new users automatically
+2. Recognize the old users and check the password
+3. Human to human version and human to device version
+
+### Human to human version
+1. Easy level and difficult level
+2. Users can view the history of all users who played this game before
+(format: user name - win time - lose time)
+3. Users can clean all the history
+
+### human to device version
+1. use socket connection
+2. every time the user put the pieces to the board, they can regret and put the piece again, when they decide where to put ultimately, they can press the "send" button
+
 ## App Demo
 We use the flow chart to show our app:
 [workflow](https://sm.ms/image/96cWtOFonLGPKed)
