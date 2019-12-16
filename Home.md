@@ -11,8 +11,7 @@ This app, “FiveInARow”, let users enjoy the famous strategy game either with
 
 ## App Demo
 We use the flow chart to show our app:
-[workflow.jpg]
-(https://sm.ms/image/96cWtOFonLGPKed)
+[workflow.jpg](https://sm.ms/image/96cWtOFonLGPKed)
 
 ## Design Documentation 
 + [Design Summary](designsummary)
