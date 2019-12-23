@@ -1,5 +1,7 @@
 Welcome to the FiveInARow wiki!
 # App - five-in-a-row
+## Project period
+From 15/04/2019 To 15/05/2019,  Postgraduate group project 
 
 ## Team structure and roles 
 + Le Fang u6590727 - team leader, help page code, user input, tricky android code(socket), app state,
